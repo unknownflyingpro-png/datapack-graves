@@ -12,6 +12,6 @@ scoreboard objectives add ket.death_grave deathCount
 
 scoreboard objectives add ket.grave_settings trigger
 scoreboard objectives add ket.graves dummy
-
+scoreboard objectives add ket.loot dummy
 execute unless predicate grave_ketket:check_data run function grave_ketket:settings
 
